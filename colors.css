@@ -1,0 +1,10 @@
+/* Site colours, based on "Mechanical and Floaty" from visme.co/blog/website-color-schemes:
+   141619 2C2E3A 050A44 0A21C0 B3B4BD */
+:root {
+  --bg: #141619; --deep: #0E1012; --panel: #1F2129; --panel2: #2C2E3A;
+  --blue: #3A50F0; --blue2: #D5D6DE; --text: #F5F5F8; --muted: #B3B4BD;
+  --btn: #0A21C0; --btn-hover: #2238DC; --btn-ink: #FFFFFF;
+  --bg-rgb: 20 22 25; --accent-rgb: 58 80 240; --bright-rgb: 213 214 222;
+  --p1: #0A21C0; --p2: #6E7080; --p3: #1A2A9A;
+}
+:root { --accent: var(--blue2); --line: rgb(var(--bright-rgb) / .14); --radius: 18px; --max: 1280px; }
