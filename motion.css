@@ -70,3 +70,5 @@
 .cert svg [pathLength] { stroke-dasharray: 1; }
 .motion .cert.in svg [pathLength] { animation: draw 1.4s ease-out calc(var(--d,0s) + .3s) backwards; }
 @media (max-width: 700px) { .hero-art { transform: none !important; } .hero-grid { opacity: .35; } }
+@keyframes drop { 50% { translate: 0 3px; } }
+.motion .resume-btn:hover .arrow { animation: drop .7s ease-in-out infinite; }

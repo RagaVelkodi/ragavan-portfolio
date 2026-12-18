@@ -11,4 +11,5 @@ Plain HTML, CSS and JavaScript, with no build step. Open `index.html` in a brows
 | `style.css` | Layout |
 | `colors.css` | Site colours |
 | `motion.css`, `motion.js` | Animations, written without libraries; they switch off for visitors who prefer reduced motion |
+| `Ragavan_Palanivelu_Resume.pdf` | Resume behind the download button; replace it with the same file name to update |
 | `photo.jpg` | Portrait |

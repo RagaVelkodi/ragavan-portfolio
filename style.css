@@ -377,3 +377,7 @@ button.text-link:hover { text-decoration: underline; }
 .poster.billing { background: radial-gradient(circle at 72% 28%,var(--p2),var(--panel2) 60%,var(--deep)); }
 .poster.management { background: radial-gradient(circle at 72% 28%,var(--p3),var(--panel2) 60%,var(--deep)); }
 .poster.charity { background: radial-gradient(circle at 72% 28%,var(--p2),var(--panel2) 60%,var(--deep)); }
+
+/* Resume download */
+.resume-btn { margin-top: 6px; min-height: 48px; }
+.resume-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
