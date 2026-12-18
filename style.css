@@ -385,3 +385,6 @@ button.text-link:hover { text-decoration: underline; }
   .hero-controls { position: static; width: calc(100% - 32px); margin-top: 30px; }
   .hero-controls .dots { margin-right: auto; }
 }
+
+/* Keep the portrait above the dark hero overlay */
+.hero-art { z-index: 0; }
