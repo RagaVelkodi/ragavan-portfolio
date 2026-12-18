@@ -368,3 +368,20 @@ button.text-link:hover { text-decoration: underline; }
 .cert p { margin: 0; color: var(--muted); font-size: .9rem; }
 .cert.learning { border-style: dashed; border-color: rgba(112,178,255,.5); }
 .cert.learning p { color: var(--blue2); font-weight: 600; }
+
+/* Hero layout. The photo always keeps its own 3:4 shape, so it is never cropped or stretched. */
+.hero-art { top: 0; bottom: 0; left: auto; right: max(24px,calc((100vw - var(--max)) / 2)); margin-block: auto; width: min(34%,420px); height: max-content; aspect-ratio: 3 / 4; }
+.hero-art img { object-position: center; }
+.hero-controls { right: auto; left: max(24px,calc((100vw - var(--max)) / 2)); bottom: 32px; }
+.hero-content { width: min(690px,58%); }
+
+/* Phones: photo first, then text, then slide buttons, all in normal flow */
+@media (max-width: 700px) {
+  .hero { display: flex; flex-direction: column; align-items: center; min-height: 0; padding: 32px 0 28px; }
+  .hero::after { background: linear-gradient(0deg,#101418 0%,transparent 45%); }
+  .hero-art { position: relative; inset: auto; z-index: 0; margin: 0 auto 30px; width: min(64vw,290px); opacity: 1; transform: none; }
+  .hero-content { width: 100%; padding: 0; }
+  .hero h1 { font-size: clamp(2.2rem,11.5vw,3.7rem); }
+  .hero-controls { position: static; width: calc(100% - 32px); margin-top: 30px; }
+  .hero-controls .dots { margin-right: auto; }
+}
