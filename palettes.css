@@ -1,4 +1,4 @@
-/* Three colour sets from visme.co/blog/website-color-schemes. Pick one with data-palette on <html> in index.html. */
+/* Colour sets from visme.co/blog/website-color-schemes. Pick one with data-palette on <html> in index.html. */
 
 /* Sleek and Futuristic: 2C3531 116466 D9B08C FFCB9A D1E8E2 */
 :root, [data-palette="sleek"] {
@@ -25,6 +25,33 @@
   --btn: #124E66; --btn-hover: #186482; --btn-ink: #FFFFFF;
   --bg-rgb: 33 42 49; --accent-rgb: 116 141 146; --bright-rgb: 211 217 212;
   --p1: #196B8C; --p2: #748D92; --p3: #124E66;
+}
+
+/* Mechanical and Floaty: 141619 2C2E3A 050A44 0A21C0 B3B4BD */
+[data-palette="mechanical"] {
+  --bg: #141619; --deep: #0E1012; --panel: #1F2129; --panel2: #2C2E3A;
+  --blue: #3A50F0; --blue2: #D5D6DE; --text: #F5F5F8; --muted: #B3B4BD;
+  --btn: #0A21C0; --btn-hover: #2238DC; --btn-ink: #FFFFFF;
+  --bg-rgb: 20 22 25; --accent-rgb: 58 80 240; --bright-rgb: 213 214 222;
+  --p1: #0A21C0; --p2: #6E7080; --p3: #1A2A9A;
+}
+
+/* Striking and Simple: 0B0C10 1F2833 C5C6C7 66FCF1 45A29E */
+[data-palette="striking"] {
+  --bg: #0B0C10; --deep: #07080B; --panel: #161C24; --panel2: #1F2833;
+  --blue: #45A29E; --blue2: #66FCF1; --text: #F4F6F6; --muted: #C5C6C7;
+  --btn: #66FCF1; --btn-hover: #45A29E; --btn-ink: #0B0C10;
+  --bg-rgb: 11 12 16; --accent-rgb: 69 162 158; --bright-rgb: 102 252 241;
+  --p1: #45A29E; --p2: #2F7F80; --p3: #3A6F78;
+}
+
+/* Blue and Refreshing: 25274D 464866 AAABB8 2E9CCA 29648A */
+[data-palette="refreshing"] {
+  --bg: #25274D; --deep: #1C1E3D; --panel: #2E305A; --panel2: #383A62;
+  --blue: #2E9CCA; --blue2: #8FD3EE; --text: #F5F6FB; --muted: #C6C7D3;
+  --btn: #2E9CCA; --btn-hover: #55B3DA; --btn-ink: #14162F;
+  --bg-rgb: 37 39 77; --accent-rgb: 46 156 202; --bright-rgb: 143 211 238;
+  --p1: #2E9CCA; --p2: #6B6D90; --p3: #29648A;
 }
 
 :root { --accent: var(--blue2); --line: rgb(var(--bright-rgb) / .14); --radius: 18px; --max: 1280px; }
