@@ -32,6 +32,7 @@ function projectCard(p) {
 }
 function renderProjects(filter="All") {
   shelf.innerHTML = projects.filter(p => filter==="All" || p.category===filter).map(projectCard).join("");
+  window.motion?.cards();
 }
 function renderSkills() {
   document.getElementById("skillsGrid").innerHTML = skillData.map(([name,group]) =>
@@ -53,6 +54,7 @@ function showSlide(index) {
   document.getElementById("heroEyebrow").textContent=f.eyebrow;
   document.getElementById("heroTitle").textContent=f.title;
   document.getElementById("heroDescription").textContent=f.desc;
+  window.motion?.hero();
   watch.textContent=f.id?"View details":"View projects";
   watch.onclick=f.id?(e)=>{e.preventDefault();openDetail(f.id);}:null;
   document.getElementById("heroDots").innerHTML=featured.map((_,i)=>`<button class="dot ${i===currentSlide?"active":""}" aria-label="Show featured project ${i+1}" aria-pressed="${i===currentSlide}" data-slide="${i}"></button>`).join("");
