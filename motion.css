@@ -68,3 +68,5 @@
   .strip-row span { font-size: 1.05rem; padding-inline: 20px; }
 }
 @media (max-width: 620px) { .hero-art { --ry: 0deg; left: 0; right: 0; margin-inline: auto; } }
+.cert svg [pathLength] { stroke-dasharray: 1; }
+.motion .cert.in svg [pathLength] { animation: draw 1.4s ease-out calc(var(--d,0s) + .3s) backwards; }
