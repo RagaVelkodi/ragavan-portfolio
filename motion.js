@@ -65,26 +65,27 @@ window.motion = (() => {
   function grid() {
     const section = $(".hero"), canvas = document.createElement("canvas"), c = canvas.getContext("2d");
     canvas.className = "hero-grid"; canvas.setAttribute("aria-hidden", "true"); section.prepend(canvas);
-    const size = 56; let w, h, pulses = [], frame = 0, last = 0;
+    const size = 56; let w, h, bright, pulses = [], frame = 0, last = 0;
     const turn = [[1, 0], [0, 1], [-1, 0], [0, -1]];
     const spawn = () => ({ x: Math.ceil(Math.random() * w / size) * size, y: Math.ceil(Math.random() * h / size) * size, dir: Math.floor(Math.random() * 4), left: size, trail: [], life: 5 + Math.random() * 7 });
     function resize() {
       const d = Math.min(devicePixelRatio || 1, 2);
+      bright = getComputedStyle(document.documentElement).getPropertyValue("--bright-rgb").trim();
       w = section.clientWidth; h = section.clientHeight;
       canvas.width = w * d; canvas.height = h * d; c.setTransform(d, 0, 0, d, 0, 0);
       pulses = Array.from({ length: Math.max(8, Math.round(w / 75)) }, spawn); paint();
     }
     function paint() {
-      c.clearRect(0, 0, w, h); c.lineWidth = 1; c.strokeStyle = "rgba(130,180,240,.09)"; c.beginPath();
+      c.clearRect(0, 0, w, h); c.lineWidth = 1; c.strokeStyle = `rgb(${bright} / .08)`; c.beginPath();
       for (let x = size; x < w; x += size) { c.moveTo(x, 0); c.lineTo(x, h); }
       for (let y = size; y < h; y += size) { c.moveTo(0, y); c.lineTo(w, y); }
       c.stroke(); c.lineWidth = 2;
       pulses.forEach((p) => {
         for (let i = 1; i < p.trail.length; i++) {
-          c.strokeStyle = `rgba(112,178,255,${i / p.trail.length * .9})`;
+          c.strokeStyle = `rgb(${bright} / ${i / p.trail.length * .9})`;
           c.beginPath(); c.moveTo(...p.trail[i - 1]); c.lineTo(...p.trail[i]); c.stroke();
         }
-        c.fillStyle = "#DCEcff"; c.beginPath(); c.arc(p.x, p.y, 2.4, 0, 7); c.fill();
+        c.fillStyle = `rgb(${bright})`; c.beginPath(); c.arc(p.x, p.y, 2.4, 0, 7); c.fill();
       });
     }
     function step(now) {
@@ -98,7 +99,7 @@ window.motion = (() => {
       });
       paint(); frame = requestAnimationFrame(step);
     }
-    resize(); new ResizeObserver(resize).observe(section);
+    resize(); addEventListener("palettechange", resize); new ResizeObserver(resize).observe(section);
     // Runs only while the hero is on screen
     if (on) new IntersectionObserver(([e]) => { cancelAnimationFrame(frame); if (e.isIntersecting) { last = performance.now(); frame = requestAnimationFrame(step); } }).observe(section);
   }

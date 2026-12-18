@@ -1,0 +1,30 @@
+/* Three colour sets from visme.co/blog/website-color-schemes. Pick one with data-palette on <html> in index.html. */
+
+/* Sleek and Futuristic: 2C3531 116466 D9B08C FFCB9A D1E8E2 */
+:root, [data-palette="sleek"] {
+  --bg: #2C3531; --deep: #222A27; --panel: #323E39; --panel2: #294643;
+  --blue: #116466; --blue2: #FFCB9A; --text: #F3FAF7; --muted: #D1E8E2;
+  --btn: #FFCB9A; --btn-hover: #D9B08C; --btn-ink: #2C3531;
+  --bg-rgb: 44 53 49; --accent-rgb: 42 156 158; --bright-rgb: 255 203 154;
+  --p1: #17888B; --p2: #A37D5E; --p3: #116466;
+}
+
+/* Cool and Collected: 003135 024950 964734 0FA4AF AFDDE5 */
+[data-palette="cool"] {
+  --bg: #003135; --deep: #00262A; --panel: #013D42; --panel2: #024950;
+  --blue: #0FA4AF; --blue2: #AFDDE5; --text: #F2FBFC; --muted: #AFDDE5;
+  --btn: #964734; --btn-hover: #AB553F; --btn-ink: #FFFFFF;
+  --bg-rgb: 0 49 53; --accent-rgb: 15 164 175; --bright-rgb: 175 221 229;
+  --p1: #0FA4AF; --p2: #964734; --p3: #0A7F88;
+}
+
+/* Cosmic Artistry: 212A31 2E3944 124E66 748D92 D3D9D4 */
+[data-palette="cosmic"] {
+  --bg: #212A31; --deep: #1A2127; --panel: #2A343E; --panel2: #2E3944;
+  --blue: #748D92; --blue2: #D3D9D4; --text: #F3F5F3; --muted: #B9C4C4;
+  --btn: #124E66; --btn-hover: #186482; --btn-ink: #FFFFFF;
+  --bg-rgb: 33 42 49; --accent-rgb: 116 141 146; --bright-rgb: 211 217 212;
+  --p1: #196B8C; --p2: #748D92; --p3: #124E66;
+}
+
+:root { --accent: var(--blue2); --line: rgb(var(--bright-rgb) / .14); --radius: 18px; --max: 1280px; }
