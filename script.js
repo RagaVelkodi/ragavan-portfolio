@@ -8,9 +8,9 @@ const projects = [
   { id:"windows", title:"Windows Business Applications", category:"Business", tag:"Desktop + web", short:"Windows-based business applications integrated with ASP.NET and SQL Server.", desc:"Designed, coded and supported Windows-based business applications using VB.NET integrated with ASP.NET and SQL Server backend systems.", tools:["VB.NET","ASP.NET","SQL Server"], where:"Vilora Technology", mark:"WIN", poster:"management" }
 ];
 const skillData = [
-  ["C# / .NET","Backend"],["ASP.NET Core & Web API","Backend"],["Entity Framework & LINQ","Backend"],
+  ["C# / .NET","Backend"],["ASP.NET Core & Web API","Backend"],["Microservices & API-first services","Backend"],["Entity Framework & LINQ","Backend"],
   ["Angular","Frontend"],["TypeScript / JavaScript","Frontend"],["HTML5 / CSS3 / Bootstrap","Frontend"],
-  ["SQL Server / T-SQL","Database"],["MySQL","Database"],["REST APIs, JWT & OAuth","Integration and security"],
+  ["SQL Server / T-SQL / MySQL","Database"],["REST APIs, JWT & OAuth","Integration and security"],
   ["Git / GitHub / Jira","Tools"],["AWS S3 & Amazon Bedrock","Cloud"],["Azure, Docker & CI/CD","Learning"]
 ];
 const featured = [
